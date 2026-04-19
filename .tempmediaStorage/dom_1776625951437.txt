@@ -1,0 +1,59 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (500,733)<div  />
+	security
+	LEXA
+	Analytics
+	[1] (810,35)<button class='text-slate-500 hover:text-[#0B1C2C] transition-all duration-300 font-sans tracking-tight'>Analysis />
+	[2] (855,35)<button class='text-slate-500 hover:text-[#0B1C2C] transition-all duration-300 font-sans tracking-tight'>Settings />
+	[3] (918,35)<button class='bg-primary-container text-white active:scale-95 transition-transform px-6 py-2 rounded-xl font-sans tracking-tight font-semibold'>Start Analysis />
+	LEXA ARCHIVE
+	[4] (67,168)<a class='text-slate-500 px-4 py-3 flex items-center gap-3 font-sans text-sm uppercase tracking-widest font-medium transition-colors duration-200 hover:bg-slate-200/50' href='/analysis'>Analysis />
+		[5] (23,168)<span >search_check />
+	[6] (67,223)<a class='bg-white text-[#0B1C2C] rounded-lg mx-2 px-4 py-3 flex items-center gap-3 font-sans text-sm uppercase tracking-widest font-medium transition-colors duration-200' href='/dashboard'>Dashboard />
+		[7] (27,223)<span >grid_view />
+	[8] (67,278)<a class='text-slate-500 px-4 py-3 flex items-center gap-3 font-sans text-sm uppercase tracking-widest font-medium transition-colors duration-200 hover:bg-slate-200/50' href='/report'>Reports />
+		[9] (23,278)<span >description />
+	[10] (67,333)<a class='text-slate-500 px-4 py-3 flex items-center gap-3 font-sans text-sm uppercase tracking-widest font-medium transition-colors duration-200 hover:bg-slate-200/50' href='/profile'>Settings />
+		[11] (23,333)<span >settings />
+	Operational Intelligence
+	System-wide performance and vulnerability metrics for current cycle.
+	Total Scans
+	0
+	No data available
+	radar
+	Threats Detected
+	0
+	check_circle
+	No threats found
+	security_update_warning
+	Safe Results
+	0%
+	pending
+	Awaiting data
+	check_circle
+	Risk Trends
+	Low
+	horizontal_rule
+	No active trend
+	analytics
+	Weekly Threat Detection
+	Real-time attack vector correlation
+	[12] (449,716)<div  />
+	Asset Breakdown
+	Cloud Infrastructure
+	64
+	%
+	Endpoint Nodes
+	22
+	%
+	External APIs
+	14
+	%
+	[13] (784,824)<button class='w-full text-center py-2 text-sm font-bold text-primary-container hover:underline transition-all'>Download Detailed PDF />
+	Recent Scan Activity
+	[14] (865,957)<span >filter_list />
+
+</current_dom>

@@ -1,0 +1,12 @@
+# Lexa-frontend Verification Plan
+
+- [ ] Navigate to http://localhost:5173/
+- [ ] Verify redirect to /login
+- [ ] Take screenshot of Login page
+- [ ] Check for "LEXA" logo
+- [ ] Check for "Access Portal" heading
+- [ ] Check for email and password inputs
+- [ ] Check for "Establish Connection" button
+- [ ] Check for "Federated Auth" section
+- [ ] Check browser console for errors
+- [ ] Report findings to user

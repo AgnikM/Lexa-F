@@ -1,0 +1,42 @@
+# LEXA Frontend Build — Task Tracker
+
+## Phase 1: Project Scaffolding
+- [ ] Scaffold Vite + React project
+- [ ] Install dependencies (react-router-dom, axios, recharts, react-hot-toast, tailwindcss)
+- [ ] Configure Tailwind with custom design system
+- [ ] Create postcss.config.js
+- [ ] Create index.css with custom utilities
+- [ ] Create .env file
+
+## Phase 2: Core Infrastructure
+- [ ] AuthContext.jsx
+- [ ] useAuth.js hook
+- [ ] api.js (Axios instance + interceptors)
+- [ ] helpers.js (utility functions)
+- [ ] ProtectedRoute.jsx
+- [ ] App.jsx (routing)
+- [ ] main.jsx (entry point)
+
+## Phase 3: Reusable Components
+- [ ] Navbar.jsx
+- [ ] Sidebar.jsx
+- [ ] Footer.jsx
+- [ ] MobileNav.jsx
+- [ ] Card.jsx
+- [ ] Button.jsx
+- [ ] Input.jsx
+- [ ] Loader.jsx
+- [ ] Modal.jsx
+
+## Phase 4: Pages
+- [ ] Login.jsx
+- [ ] Home.jsx
+- [ ] Analysis.jsx
+- [ ] Dashboard.jsx
+- [ ] Report.jsx
+- [ ] Profile.jsx
+
+## Phase 5: Verification
+- [ ] npm install succeeds
+- [ ] npm run dev starts without errors
+- [ ] Browser test all routes

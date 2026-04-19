@@ -1,0 +1,28 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (128,35)<a class='text-2xl font-bold tracking-tighter text-[#0B1C2C]' href='/home'>LEXA />
+[1] (174,35)<a class='text-slate-500 hover:text-[#0B1C2C] transition-all duration-300' href='/analysis'>Analysis />
+[2] (221,35)<a class='text-slate-500 hover:text-[#0B1C2C] transition-all duration-300' href='/dashboard'>Dashboard />
+[3] (267,35)<a class='text-slate-500 hover:text-[#0B1C2C] transition-all duration-300' href='/report'>Reports />
+[4] (800,35)<button class='material-symbols-outlined text-[#0B1C2C] p-2 hover:bg-slate-100 rounded-full transition-transform active:scale-95'>security />
+[5] (853,35)<button class='bg-primary-container text-on-primary-container px-5 py-2 rounded-xl text-sm font-bold tracking-tight active:scale-95 transition-transform hover:bg-black hover:text-white'>Start Analysis />
+System Active: Monitoring 1.2M Assets
+Intelligent Threat
+Detection, Simplified.
+Deploy an invisible shield powered by neural-pattern recognition. LEXA isolates document malware, identifies phishing vectors, and scores risks in microseconds.
+[6] (166,658)<button class='bg-primary-container text-white px-8 py-4 rounded-xl font-bold flex items-center gap-2 hover:bg-black transition-all group'>Start Analysis
+arrow_forward />
+	arrow_forward
+[7] (268,658)<button class='bg-surface-container-lowest border border-outline-variant/30 text-on-surface px-8 py-4 rounded-xl font-bold hover:bg-surface-container-low transition-all'>View Demo />
+Scanning Core_v4.sys
+radar
+Encrypted Link Scanned
+SAFE
+PDF Attachment
+MALWARE
+Precision Components
+Our surgical approach to security ensures zero false positives while maintaining maximum throughput.
+
+</current_dom>

@@ -1,0 +1,5 @@
+# Task: Verify Lexa-frontend Login Page
+
+- [ ] Navigate to http://localhost:5173/login
+- [ ] Capture screenshot of the login page
+- [ ] Return screenshot path
